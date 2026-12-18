@@ -182,3 +182,13 @@ Module managed by [DNX Solutions](https://github.com/DNXLabs).
 ## License
 
 Apache 2 Licensed. See [LICENSE](https://github.com/DNXLabs/terraform-aws-ecs/blob/master/LICENSE) for full details.
+
+## Dependency updates
+
+Every Monday, Dependabot checks GitHub Actions used to test, document and release the module. The root module specifies a Terraform runtime requirement. The pinned external modules are under `example/`, outside this update schedule.
+
+New action releases have a one-day wait. Minor and patch updates go together, and major upgrades get separate PRs.
+
+Dependabot can keep up to two routine update PRs open at a time.
+
+Review the pull request before merging. See the [Dependabot settings](.github/dependabot.yml).
